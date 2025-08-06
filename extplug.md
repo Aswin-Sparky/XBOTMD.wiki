@@ -23,6 +23,16 @@
 
 ## ➥ _[FD](https://gist.githubusercontent.com/A-S-W-I-N-S-P-A-R-K-Y/e5991b8a4b2078b50ab1840bae90bc68)_
 
+## ➥ _[Alive Message](https://gist.github.com/A-S-W-I-N-S-P-A-R-K-Y/0ce6bff422eb27311f7247fd0e5778da)_
+
+## ➥ _[Fake Hack](https://gist.github.com/A-S-W-I-N-S-P-A-R-K-Y/322aa0afc25c1448da848050dbf9aea2)_
+
+## ➥ _[Bgm for Names](https://gist.github.com/A-S-W-I-N-S-P-A-R-K-Y/bd8f8287954b71cd082e7b9c3c72d4c1)_
+
+## ➥ _[Auto Bio](https://gist.github.com/A-S-W-I-N-S-P-A-R-K-Y/52cc475487532f41837bcce784a9d33b)_
+
 ## ➥ _[]()_
 
+## ➥ _[]()_
 
+## ➥ _[Sample Plugin](https://gist.github.com/A-S-W-I-N-S-P-A-R-K-Y/bd364ab50a0ddfa43042418b6980826c)_
