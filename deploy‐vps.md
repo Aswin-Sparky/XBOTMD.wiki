@@ -19,7 +19,7 @@ Follow the steps below carefully to get your bot running in no time.
 2. Ensure **Node.js** is installed and working.
 3. Click the button below to download the setup script.
 
-   [![Download Setup Script](https://img.shields.io/badge/⬇️_Download-Setup_Script-blue?style=for-the-badge)](https://github.com/A-S-W-I-N-S-P-A-R-K-Y/X--BOT--MD/releases/download/panel-setup-v1/run.js)
+   [![Download Setup Script](https://img.shields.io/badge/⬇️_Download-Setup_Script-blue?style=for-the-badge)](https://github.com/A-S-W-I-N-S-P-A-R-K-Y/X--BOT--MD/releases/download/panel-setup-v1/index.js)
 
 4. **Upload** the downloaded script to your Panel’s file manager.
 5. **Edit** the file and add the following required variables:
